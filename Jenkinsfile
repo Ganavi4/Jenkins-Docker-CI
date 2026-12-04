@@ -19,11 +19,13 @@ pipeline {
             }
         }
 
-        stage('3. Build & Tag Docker Image') {
-            steps {
-                bat "docker build -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} -t ${REGISTRY}/${IMAGE_NAME}:latest ."
-            }
-        }
+      stage('3. Build & Tag Docker Image') {
+    steps {
+        bat '"C:\\Users\\ganav\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" --version'
+
+        bat '"C:\\Users\\ganav\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} -t ${REGISTRY}/${IMAGE_NAME}:latest .'
+    }
+}
 
         stage('4. Push Image to Registry') {
             steps {
