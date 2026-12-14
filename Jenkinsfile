@@ -29,7 +29,7 @@ pipeline {
 
         stage('4. Push Image to Registry') {
             steps {
-                bat '"C:/Users/ganav/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" push localhost:5000/abh-app:2
+                bat '"C:/Users/ganav/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" push localhost:5000/abh-app:2'
                bat '"C:/Users/ganav/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" push localhost:5000/abh-app:latest'
             }
         }
